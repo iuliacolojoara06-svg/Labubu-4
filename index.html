@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course homepage - Iulia Colojoara</title>
+  
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .skills-table {
+      border-collapse: collapse;
+      width: 100%;
+      max-width: 500px;
+      margin-top: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      border-radius: 8px;
+      overflow: hidden; 
+    }
+    table {
+      border-collapse: collapse;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My course homepage</h1>
+    <p>Discovering the art of Web Design.</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="./contact.html">Contact</a></li>
+      <li><a href="#">Course site</a></li>
+      <li><a href="#">Resources</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+    <section>
+      <h2>About me / Course goals</h2>
+      <p>My name is Iulia, I am an athlete and i like mtb</p>
+    </section>
+
+    <section>
+      <h2>Photo</h2>
+      <img src="images/canyon.jpeg" alt="Nice Canyon mtb" width="300" style="border-radius: 10px;">
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <table class="skills-table">
+        <thead>
+          <tr>
+            <th scope="col" colspan="3" class="main-header">Personal Skills</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row" rowspan="3" class="side-category">Programming</th>
+            <td>Python</td>
+            <td style="background-color: #d4edda; color: #155724; font-weight: bold; border-left: 1px solid #dee2e6;">JavaScript</td>
+          </tr>
+          <tr>
+            <td>C/C++</td>
+            <td style="background-color: #f8d7da; color: #721c24; font-weight: bold; border-left: 1px solid #dee2e6;">Java</td>
+          </tr>
+          <tr>
+            <td>Java</td>
+            <td>-</td>
+          </tr>
+          <tr>
+            <th scope="row" rowspan="4" class="side-category">Design</th>
+            <td colspan="2">Figma</td>
+          </tr>
+          <tr>
+            <td colspan="2">Adobe XD</td>
+          </tr>
+          <tr>
+            <td colspan="2">Photoshop</td>
+          </tr>
+          <tr>
+            <td colspan="2">UI/UX</td>
+          </tr>
+          <tr>
+            <th scope="row" class="side-category">Other</th>
+            <td colspan="2">Git</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Personal Projects Portfolio</h2>
+      <table border="1" style="width: 100%;">
+        <caption>A summary of my personal development projects</caption>
+        <thead>
+          <tr>
+            <th scope="col">Project Name</th>
+            <th scope="col">Description</th>
+            <th scope="col">Technologies</th>
+            <th scope="col">Difficulty</th>
+            <th scope="col">Link</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>University Website</td>
+            <td>A replica of a university portal.</td>
+            <td>HTML5, CSS3</td>
+            <td>Low</td>
+            <td><a href="https://github.com" target="_blank">GitHub</a></td>
+          </tr>
+          <tr>
+            <td>Python Script</td>
+            <td>Automation script for data analysis.</td>
+            <td>Python, Pandas</td>
+            <td>Medium</td>
+            <td><a href="#" target="_blank">Demo</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <hr>
+    <p>Iulia Colojoara · Web Design · Semester 2 · 2026</p>
+  </footer>
+
+</body>
+</html>

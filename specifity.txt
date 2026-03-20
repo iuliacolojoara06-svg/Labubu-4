@@ -1,0 +1,4 @@
+La paragraful D, browserul alege culoarea definită de #warning.info (darkorange) deoarece selectorul de ID 
+combinat cu clasă are cea mai mare specificitate. Pentru font-family, câștigă tot #warning.info. La h1, 
+culoarea devine cea din <style> (intern), deoarece CSS-ul intern scris după link-ul extern îl 
+suprascrie pe acesta.

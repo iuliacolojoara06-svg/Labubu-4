@@ -1,0 +1,31 @@
+h1 {
+    color: blue; 
+    font-style: italic;
+    padding: 10px;
+}
+.skills-table {
+    border: 2px solid #6221c5;
+    margin-top: 20px;
+}
+.skills-table td {
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    text-align: left;
+}
+.side-category {
+    background-color: #7b32f5;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+.main-header {
+    background-color: #6221c5;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 15px;
+}
+.skills-table tr:nth-child(even) {
+    background-color: #f8f9ff;
+}
